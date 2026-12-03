@@ -58,7 +58,6 @@ ITAI-2277-AI-Capstone/
 ├── .dvc/                       # DVC configuration and remote cache tracking
 ├── Data/                       # Raw, intermediate, and clustered Parquet/SQLite datasets (.dvc tracked)
 ├── Demos/                      # Recorded video demonstrations and walkthroughs
-├── Documentation/              # Weekly technical PDF documentation across Phases 01–05
 ├── Notebooks/                  # Exploratory Data Analysis (EDA), clustering validation & model training notebooks
 ├── Presentations/              # Phase milestone and Final Phase 05 presentation slide decks
 ├── .dvcignore                  # DVC ignore rules
